@@ -31,7 +31,7 @@ Use explicit user context and available repository/hosting metadata to make that
 - "main에 합쳐" 같은 요청이면 main을 fast-forward하고 `git push origin main`까지 한 뒤, 브랜치를 로컬과 원격에서 지운다. 명령을 사용자에게 넘기지 않는다.
 - 커밋 전에 `git diff`를 보고 사용자가 고친 주석 등 커밋되지 않은 수정을 함께 넣는다.
 - `main`에 plain `--force`는 쓰지 않는다.
-- 커밋 제목은 한국어 문어체 한 줄로 짧게 쓴다(예: `feat: Wi-Fi AP·Client 설정 추가`). 티켓 작업은 `[<티켓 키>] ` 접두어를 붙이고, 티켓과 무관한 수정은 접두어 없이 `fix:` 등으로 따로 커밋한다.
+- 커밋 제목은 한국어 문어체 한 줄로 짧게 쓴다(예: `feat: Wi-Fi AP와 Client 설정 추가`). 티켓 작업은 `[<티켓 키>] ` 접두어를 붙이고, 티켓과 무관한 수정은 접두어 없이 `fix:` 등으로 따로 커밋한다.
 - 커밋 정리를 요청받으면 다시 쌓기 전에 커밋 배치안을 2~3개(예: 지금 그대로 / 묶기 / 더 나누기) 제목 목록으로 보여주고 고르게 한다.
 
 아래 Publication guardrail은 이 규칙과 다르면 이 규칙을 따른다.
